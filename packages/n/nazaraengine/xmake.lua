@@ -6,7 +6,7 @@ package("nazaraengine")
 
     set_urls("https://github.com/NazaraEngine/NazaraEngine.git")
 
-    add_versions("2026.12.12", "10cd08017fa8818b380d20fcedcec08ed0e7565b")
+    add_versions("2026.12.19", "eeba141f30171a9c1eb5a0f4363513525cf11b45")
 
     add_deps("nazarautils")
 
